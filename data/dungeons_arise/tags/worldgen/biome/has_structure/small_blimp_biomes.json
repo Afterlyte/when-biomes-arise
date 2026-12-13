@@ -1,4 +1,8 @@
 {
-    "replace": true,
-    "values": []
+    "replace": false,
+    "values": [
+        "#minecraft:has_structure/desert_pyramid",
+        "#minecraft:has_structure/village_snowy",
+        "#minecraft:is_savanna"
+    ]
 }
