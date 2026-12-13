@@ -1,6 +1,9 @@
 {
     "pack": {
-        "pack_format": 15,
+        "pack_format": 9,
+        "supported_formats": [9, 101]
+        "min_version": 9,
+        "max_version": 101,
         "description": "A datapack for When Dungeons Arise that adds better worldgen tag compatibility"
     }
 }
